@@ -15,7 +15,7 @@
   // Send people straight to the store for the browser they're using, once that store link exists.
   (() => {
     const ua = navigator.userAgent;
-    const chrome = 'https://chromewebstore.google.com/detail/odopkminmibkgdpajaadpoakjpadaojf', edge = './#install', firefox = './#install';
+    const chrome = 'https://chromewebstore.google.com/detail/odopkminmibkgdpajaadpoakjpadaojf', edge = 'https://microsoftedge.microsoft.com/addons/detail/ocafonlfinkgcgbdmhmkabinioopkijn', firefox = './#install';
     let to = '';
     if (/Firefox\//.test(ua)) to = firefox.startsWith('http') ? firefox.replace(/\/?$/, '/reviews/') : '';
     else if (/Edg\//.test(ua)) to = edge.startsWith('http') ? edge : '';
@@ -33,7 +33,7 @@
     <p class="lede">Pick the store you installed it from. A few words about your pet help other people find it.</p>
     <div class="cta">
       <a class="btn primary" href="https://chromewebstore.google.com/detail/odopkminmibkgdpajaadpoakjpadaojf" rel="noopener">Chrome Web Store</a>
-      <a class="btn" href="./#install" aria-disabled="true" title="Coming soon">Edge Add-ons</a>
+      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/ocafonlfinkgcgbdmhmkabinioopkijn" rel="noopener">Edge Add-ons</a>
       <a class="btn" href="./#install" aria-disabled="true" title="Coming soon">Firefox Add-ons</a>
     </div>
     <p>Found a problem instead? <a href="https://github.com/lakshmisraj/page-pet/issues">Tell us on GitHub</a> and we'll fix it.</p>
